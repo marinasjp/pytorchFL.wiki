@@ -71,8 +71,13 @@
 * 05/02/24 [5 hours] Read paper about solution to attack which changes the learning rate based on the agreement of client updates. Tweak attack code to be achieve high backdoor accuracy while maintaining main task accuracy: the attack works better when it is carried out later
 * 06/02/24 [5 hours] Attack on every round after round 50 with 11 adversaries: Attack reaches 100% accuracy but main task reduces from ~70% to ~15%. Attack once after round 50 with 1 adversary: attack reaches >90% then decreases slowly and main task accuracy is 10% less
 * 07/02/24 [3 hours] Comiling defenses I read into presentation. Reflecting on my own solution. Changing ratio of clean vs tampered images to increase attack accuracy while going unnoticed: 70% is a good middle point.
-
-
-
-* 07/02/24 [3 hours]
-* 07/02/24 [3 hours]
+* 09/02/24 [3 hours] Implement one-shot attack
+* 11/02/24 [3 hours] Rerun experiments to show in the meeting: Google Colab closed my runtime several times before I could finish it
+* 13/02/24 [2 hours] Read papers about solutions: My solution could involve pruning neurons and voting of clients
+* 14/02/24 [1 hours] Attempt to improve accuracy of one-shot attack by changing the hyperparameters.
+* 15/02/24 [4 hours] Change code to be able to work with an older version of Pytorch. Manage dependency issues. 
+* 16/02/24 [3 hours] Researching pruning defenses.
+* 17/02/24 [3 hours] Adjusting hyperparameters of one-shot attack.
+* 18/02/24 [2 hours] Researching pruning defenses.
+* 19/02/24 [1 hour] Change cifar model hyperparameters to "FL attack backdoor mechanism": model accuracy is improved, takes 200 rounds
+* 20/02/24 [6 hours] Implementing different loss function for one-shot attack. Implement neuron pruning under.
