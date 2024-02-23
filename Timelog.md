@@ -80,4 +80,7 @@
 * 17/02/24 [3 hours] Adjusting hyperparameters of one-shot attack.
 * 18/02/24 [2 hours] Researching pruning defenses.
 * 19/02/24 [1 hour] Change cifar model hyperparameters to "FL attack backdoor mechanism": model accuracy is improved, takes 200 rounds
-* 20/02/24 [6 hours] Implementing different loss function for one-shot attack. Implement neuron pruning under.
+* 20/02/24 [6 hours] Implementing different loss function for one-shot attack.
+* 21/02/24 [3 hours] Run one-shot attack several times and adjust hyperparameters. Compile defense approaches into slides and design mine. 
+* 22/02/24 [5 hours] Implement code that reads the average neural activation of each neuron in the last convolutional layer of the model - this is the first step to implement the neuron pruning defense.
+* 23/02/24 [4 hours] Plot results from several runs of code. Implement changes from code that raches 90% into mine.
