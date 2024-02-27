@@ -84,3 +84,7 @@
 * 21/02/24 [3 hours] Run one-shot attack several times and adjust hyperparameters. Compile defense approaches into slides and design mine. 
 * 22/02/24 [5 hours] Implement code that reads the average neural activation of each neuron in the last convolutional layer of the model - this is the first step to implement the neuron pruning defense.
 * 23/02/24 [4 hours] Plot results from several runs of code. Implement changes from code that raches 90% into mine.
+* 24/02/24 [4 hours] Refactor code to improve structure and quality.
+* 25/02/24 [3 hours] Refactor code, fixing bugs.
+* 26/02/24 [6 hours] Reading papers about other solutions.
+* 27/02/24 [4 hours] Reading papers, fixing bugs, implementing changes on model for CIFAR10: accuracy seems to remain too low.
