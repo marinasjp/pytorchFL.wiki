@@ -91,3 +91,6 @@
 * 28/02/24 [2 hours] Reading more papers!
 * 29/02/24 [4 hours] Finetuning model replacement attack on blood cell dataset and on CIFAR10: Seems good on CIFAR10 when it is done once, but does not reach same accuracy when it is repeated 10 epochs later.
 * 01/03/24 [6 hours] Reading papers, developing my own defense strategy. Finetuning replacement attack on blood cell dataset.
+* 02/03/24 [2 hours] Fixing bugs in one-shot attack.
+* 03/03/24 [2 hours] Understanding math behind hypergradient based backdoor removal.
+* 04/03/24 [5 hours] Implementing backdoor removal and understanding source code. Adapting one-shot attack.
