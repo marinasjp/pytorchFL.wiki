@@ -93,4 +93,5 @@
 * 01/03/24 [6 hours] Reading papers, developing my own defense strategy. Finetuning replacement attack on blood cell dataset.
 * 02/03/24 [2 hours] Fixing bugs in one-shot attack.
 * 03/03/24 [2 hours] Understanding math behind hypergradient based backdoor removal.
-* 04/03/24 [5 hours] Implementing backdoor removal and understanding source code. Adapting one-shot attack.
+* 04/03/24 [8 hours] Implementing backdoor removal and understanding source code. Adapting one-shot attack.
+* 04/03/24 [11 hours] Fine-tuning one-shot, implementing solution
