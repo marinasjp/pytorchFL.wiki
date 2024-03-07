@@ -94,4 +94,6 @@
 * 02/03/24 [2 hours] Fixing bugs in one-shot attack.
 * 03/03/24 [2 hours] Understanding math behind hypergradient based backdoor removal.
 * 04/03/24 [8 hours] Implementing backdoor removal and understanding source code. Adapting one-shot attack.
-* 04/03/24 [11 hours] Fine-tuning one-shot, implementing solution
+* 05/03/24 [11 hours] Fine-tuning one-shot, implementing solution
+* 06/03/24 [9 hours] Fixing bugs in solution: it now partially removes backdoor from dataset I produce
+* 07/03/24 [12 hours] Solution seems to work for my problem. Fixing bugs and fine tuning it to remove backdoor to at most 10% while preserving accuracy.
