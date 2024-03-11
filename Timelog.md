@@ -98,3 +98,6 @@
 * 06/03/24 [9 hours] Fixing bugs in solution: it now partially removes backdoor from dataset I produce
 * 07/03/24 [12 hours] Solution seems to work for my problem. Fixing bugs and fine tuning it to remove backdoor to at most 10% while preserving accuracy.
 * 08/03/24 [10 hours] Collecting results and finding correct values to classify poisoned model. Implementing second part of defese: detection.
+* 09/03/24 [7 hours] The detection showed bug: the results were collected on one run of the algorithm, second run gives completely different results.
+* 10/03/24 [15 hours] Taking measurements. Fixing bug inhypergradient calculation: gives insconsistent results. Root cause seems to be not calling model.eval()
+* 11/03/24 [10 hours] Fixing bug and adjusting parameters. Taking measurements and finding threshold value.
