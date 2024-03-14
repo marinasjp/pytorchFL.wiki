@@ -100,4 +100,7 @@
 * 08/03/24 [10 hours] Collecting results and finding correct values to classify poisoned model. Implementing second part of defese: detection.
 * 09/03/24 [7 hours] The detection showed bug: the results were collected on one run of the algorithm, second run gives completely different results.
 * 10/03/24 [15 hours] Taking measurements. Fixing bug inhypergradient calculation: gives insconsistent results. Root cause seems to be not calling model.eval()
-* 11/03/24 [10 hours] Fixing bug and adjusting parameters. Taking measurements and finding threshold value.
+* 11/03/24 [10 hours] Fixing bug and adjusting parameters. Taking measurements and finding threshold value. Writing dissertation.
+* 12/03/24 [11 hours] Find threshold to distinguish between a clean model and a poisoned one. 
+* 13/03/24 [12 hours] Implement feature that detects and removes attackers. Gathering more data.
+* 14/03/24 [10 hours] Running defense during the training phase, taking measurements.
