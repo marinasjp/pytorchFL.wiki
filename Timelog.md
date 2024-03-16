@@ -104,3 +104,5 @@
 * 12/03/24 [11 hours] Find threshold to distinguish between a clean model and a poisoned one. 
 * 13/03/24 [12 hours] Implement feature that detects and removes attackers. Gathering more data.
 * 14/03/24 [10 hours] Running defense during the training phase, taking measurements.
+* 15/03/24 [7.5 hours] Deeply understanding maths behind solution. Run experiments. Write dissertation 
+* 16/03/24 [ hours] Running experiments. Adapting defense to work on the blood cell dataset. Writting dissertation.
