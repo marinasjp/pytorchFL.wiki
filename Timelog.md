@@ -107,3 +107,7 @@
 * 15/03/24 [7.5 hours] Deeply understanding maths behind solution. Run experiments. Write dissertation 
 * 16/03/24 [9.5 hours] Running experiments. Adapting defense to work on the blood cell dataset. Writting dissertation.
 * 17/03/24 [11 hours] Running experiments, refactoring code. Writting dissertation.
+* 18/03/24 [11 hours] Writing dissertation and cleaning code.
+* 19/03/24 [13 hours]  Writing dissertatio
+* 10/03/24 [12 hours]  Writing dissertatio
+* 21/03/24 [14 hours]  Writing dissertatio
